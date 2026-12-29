@@ -1,15 +1,15 @@
 {
  "app": {
-  "version": "0.1.0",
-  "url": "dalgong-setup-0.1.0.exe",
-  "sha256": "db4acab27dd3b6f96780506517e38ab583ed6db8f5373c297ec16c2ef2668e51",
+  "version": "0.1.1",
+  "url": "dalgong-setup-0.1.1.exe",
+  "sha256": "343a01f7bfb8968f03e7c55a6b50738b4488bdfe2bb68d9ae2967f30cca56fc5",
   "notes": ""
  },
  "ui": {
-  "version": "0.1.0",
-  "minApp": "0.1.0",
-  "url": "dalgong-ui-0.1.0.zip",
-  "sha256": "2ffc7677ab51eadbdecfc590bc1038ce6c53c73ad645833ecf82b3574ed9697f",
+  "version": "0.1.1",
+  "minApp": "0.1.1",
+  "url": "dalgong-ui-0.1.1.zip",
+  "sha256": "b476dadc3fcdbb784ec83c7e4edafce02658bd405f5fc78ff9d2cfbdecbd4e33",
   "notes": ""
  }
 }
