@@ -6,10 +6,10 @@
   "notes": ""
  },
  "ui": {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minApp": "0.1.1",
-  "url": "dalgong-ui-0.1.1.zip",
-  "sha256": "b476dadc3fcdbb784ec83c7e4edafce02658bd405f5fc78ff9d2cfbdecbd4e33",
-  "notes": ""
+  "url": "dalgong-ui-0.1.2.zip",
+  "sha256": "d33b7ed07aac2ca80378454837e29999fe7a611f6b8d006858ae8b747f584047",
+  "notes": "하자관리: 연도별 시트 엑셀(한셀 저장본 포함) 한꺼번에 등록 · 날짜를 오늘 기준으로"
  }
 }
