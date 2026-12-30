@@ -6,10 +6,10 @@
   "notes": ""
  },
  "ui": {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "minApp": "0.1.1",
-  "url": "dalgong-ui-0.1.4.zip",
-  "sha256": "62e47ebaa631078e96ded2ab27080fd5b1bd3fcd2732a7c5b4cd0697fa5ac57b",
-  "notes": "근무편성표를 기존 서식 모양으로 (제목·연월·구분·지정휴무일 한 표) · 기호는 근무 종류대로"
+  "url": "dalgong-ui-0.1.5.zip",
+  "sha256": "e4e2f1c15b0101afd42e40914f3f7c3bbee1a9ff10dac2f5a04587b2abdb4ad5",
+  "notes": "근무표 파일 넣기(지난달 근무편성표 PDF·hwpx, 요일별 편성안 hwpx) · 일반직·공무직·실버직·기간제 순서 · 야간 사업장 · 파견 표시"
  }
 }
