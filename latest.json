@@ -6,10 +6,10 @@
   "notes": ""
  },
  "ui": {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "minApp": "0.1.1",
-  "url": "dalgong-ui-0.1.5.zip",
-  "sha256": "e4e2f1c15b0101afd42e40914f3f7c3bbee1a9ff10dac2f5a04587b2abdb4ad5",
-  "notes": "근무표 파일 넣기(지난달 근무편성표 PDF·hwpx, 요일별 편성안 hwpx) · 일반직·공무직·실버직·기간제 순서 · 야간 사업장 · 파견 표시"
+  "url": "dalgong-ui-0.1.6.zip",
+  "sha256": "8a5fbd1382b196fea549bbb100702d913fbe66d9fe14845c3ba7ee8855b5d810",
+  "notes": "결재용 초과근무내역 엑셀(아마란스 근태 추출 자료) · 근무편성표 사업장별 묶음(사무실·휴양림·투어관광버스·치유의숲·야간) · 파견 * 표시"
  }
 }
